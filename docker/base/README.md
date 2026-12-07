@@ -8,7 +8,7 @@
 
 ## About this image
 
-A slim image that contains the Pulumi CLI and its language plugins, but no language toolchains such as Node.js or Python. Use it as a base for your own image when you want to choose exactly which languages and tools to install. For an image with a language already installed, see [`pulumi/pulumi-nodejs`](https://hub.docker.com/r/pulumi/pulumi-nodejs), [`pulumi/pulumi-python`](https://hub.docker.com/r/pulumi/pulumi-python), [`pulumi/pulumi-go`](https://hub.docker.com/r/pulumi/pulumi-go), [`pulumi/pulumi-dotnet`](https://hub.docker.com/r/pulumi/pulumi-dotnet), or [`pulumi/pulumi-java`](https://hub.docker.com/r/pulumi/pulumi-java).
+A slim image that contains the Pulumi CLI and its language plugins, but no language toolchains such as Node.js or Python. Use it as a base for your own image when you want to choose exactly which languages and tools to install. For an image with a language already installed, see [`pulumi/pulumi-nodejs`](https://hub.docker.com/r/pulumi/pulumi-nodejs), [`pulumi/pulumi-python`](https://hub.docker.com/r/pulumi/pulumi-python), [`pulumi/pulumi-go`](https://hub.docker.com/r/pulumi/pulumi-go), [`pulumi/pulumi-dotnet`](https://hub.docker.com/r/pulumi/pulumi-dotnet), [`pulumi/pulumi-java`](https://hub.docker.com/r/pulumi/pulumi-java), or [`pulumi/pulumi-yaml`](https://hub.docker.com/r/pulumi/pulumi-yaml).
 
 ## Tags and platforms
 

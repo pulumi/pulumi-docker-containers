@@ -51,7 +51,7 @@ def expected_categories():
         for version in [info["default"]] + info["additional"]:
             for arch in ARCHS:
                 expected.add(f"pulumi-{sdk}-{version}-debian-{arch}")
-    for sdk in ["nodejs", "python", "dotnet", "go"]:
+    for sdk in ["nodejs", "python", "dotnet", "go", "yaml"]:
         expected.add(f"pulumi-{sdk}-ubi")
     return expected
 

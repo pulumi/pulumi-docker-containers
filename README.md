@@ -19,6 +19,7 @@ The source for Pulumi's official Docker images.
 | [`pulumi/pulumi-go`](https://hub.docker.com/r/pulumi/pulumi-go) | The Pulumi CLI with the Go toolchain. | [README](https://github.com/pulumi/pulumi-docker-containers/blob/main/docker/go/README.md) |
 | [`pulumi/pulumi-dotnet`](https://hub.docker.com/r/pulumi/pulumi-dotnet) | The Pulumi CLI with the .NET SDK, for C#, F#, and VB.NET programs. Defaults to .NET 8.0. Also published per version: `pulumi-dotnet-8.0`, `pulumi-dotnet-9.0`, `pulumi-dotnet-10.0`. | [README](https://github.com/pulumi/pulumi-docker-containers/blob/main/docker/dotnet/README.md) |
 | [`pulumi/pulumi-java`](https://hub.docker.com/r/pulumi/pulumi-java) | The Pulumi CLI with OpenJDK, Maven, and Gradle. | [README](https://github.com/pulumi/pulumi-docker-containers/blob/main/docker/java/README.md) |
+| [`pulumi/pulumi-yaml`](https://hub.docker.com/r/pulumi/pulumi-yaml) | The Pulumi CLI with the YAML language runtime preinstalled. | [README](https://github.com/pulumi/pulumi-docker-containers/blob/main/docker/yaml/README.md) |
 | [`pulumi/pulumi-provider-build-environment`](https://hub.docker.com/r/pulumi/pulumi-provider-build-environment) | The kitchen sink image plus tools for building Pulumi providers. | [README](https://github.com/pulumi/pulumi-docker-containers/blob/main/docker/provider-build-environment/README.md) |
 
 The slim language images are much smaller than `pulumi/pulumi`, at 200 to 300 MB compared to about 2 GB.

@@ -15,6 +15,7 @@ components:
   - pulumi-go
   - pulumi-dotnet
   - pulumi-java
+  - pulumi-yaml
   - pulumi-provider-build-environment
 kinds:
   - label: Breaking Changes

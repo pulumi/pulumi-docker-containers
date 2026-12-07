@@ -72,6 +72,18 @@ IMAGES = {
         f"- OpenJDK {v['java']}, with Maven and Gradle.\n"
         "- `git` and `curl`.",
     },
+    "pulumi-yaml": {
+        "readme": "docker/yaml/README.md",
+        "sdk": "yaml",
+        "language": "YAML",
+        "short_description": "Pulumi CLI with the YAML language runtime preinstalled, for Pulumi YAML programs.",
+        "summary": "The Pulumi CLI with the YAML language runtime preinstalled.",
+        "about": "A slim image for running Pulumi YAML programs. The YAML language runtime is installed when "
+        "the image is built, so it does not need to be downloaded on first use. No separate language toolchain "
+        "is required. Provider plugins are downloaded as needed.",
+        "contents": lambda v: "- The Pulumi CLI and the YAML language runtime.\n"
+        "- `git` and `curl`.",
+    },
     "pulumi-provider-build-environment": {
         "readme": "docker/provider-build-environment/README.md",
         "short_description": "The pulumi/pulumi image plus tools for building Pulumi providers.",
