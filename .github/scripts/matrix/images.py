@@ -78,9 +78,7 @@ IMAGES = {
         "language": "YAML",
         "short_description": "Pulumi CLI with the YAML language runtime preinstalled, for Pulumi YAML programs.",
         "summary": "The Pulumi CLI with the YAML language runtime preinstalled.",
-        "about": "A slim image for running Pulumi YAML programs. The YAML language runtime is installed when "
-        "the image is built, so it does not need to be downloaded on first use. No separate language toolchain "
-        "is required. Provider plugins are downloaded as needed.",
+        "about": "A slim image that contains the Pulumi CLI and YAML runtime, for running Pulumi programs written in YAML.",
         "contents": lambda v: "- The Pulumi CLI and the YAML language runtime.\n"
         "- `git` and `curl`.",
     },

@@ -8,7 +8,7 @@
 
 ## About this image
 
-A slim image for running Pulumi YAML programs. The YAML language runtime is installed when the image is built, so it does not need to be downloaded on first use. No separate language toolchain is required. Provider plugins are downloaded as needed.
+A slim image that contains the Pulumi CLI and YAML runtime, for running Pulumi programs written in YAML.
 
 It contains:
 
