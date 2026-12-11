@@ -1,4 +1,0 @@
-component: pulumi
-kind: fix
-body: Keep the YAML language runtime preinstalled for root and nonroot users after it was unbundled from the CLI in v3.280.0.
-time: 2026-12-11T11:02:51.51438+01:00

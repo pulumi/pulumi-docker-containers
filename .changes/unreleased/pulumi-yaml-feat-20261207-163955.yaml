@@ -1,4 +1,4 @@
 component: pulumi-yaml
 kind: feat
-body: Add Debian and UBI images with the YAML language runtime preinstalled independently of the Pulumi CLI bundle.
+body: Add Debian and UBI YAML images and keep the YAML runtime preinstalled in the root and nonroot kitchen-sink images after it was unbundled from the CLI in v3.280.0.
 time: 2026-12-07T16:39:55.937474+01:00
