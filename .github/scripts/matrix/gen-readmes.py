@@ -247,8 +247,8 @@ def base_readme():
 A slim image that contains the Pulumi CLI and its language plugins, but no language toolchains such as Node.js or \
 Python. Use it as a base for your own image when you want to choose exactly which languages and tools to install. For an image with a language already \
 installed, see [`pulumi/pulumi-nodejs`]({hub("pulumi-nodejs")}), [`pulumi/pulumi-python`]({hub("pulumi-python")}), \
-[`pulumi/pulumi-go`]({hub("pulumi-go")}), [`pulumi/pulumi-dotnet`]({hub("pulumi-dotnet")}), or \
-[`pulumi/pulumi-java`]({hub("pulumi-java")}).
+[`pulumi/pulumi-go`]({hub("pulumi-go")}), [`pulumi/pulumi-dotnet`]({hub("pulumi-dotnet")}), \
+[`pulumi/pulumi-java`]({hub("pulumi-java")}), or [`pulumi/pulumi-yaml`]({hub("pulumi-yaml")}).
 """,
         BASE_TAGS,
         slim_usage("pulumi-base"),

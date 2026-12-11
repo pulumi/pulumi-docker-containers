@@ -37,7 +37,7 @@ docker build \
   docker/pulumi
 ```
 
-The single language images also need `--build-arg LANGUAGE_VERSION=<version>`.
+The single language images also need `--build-arg LANGUAGE_VERSION=<version>`, except YAML, which has no separate toolchain.
 
 ## READMEs
 

@@ -14,6 +14,8 @@ unversioned = {
     "java": {
         "version": "21",
     },
+    # YAML needs no separate toolchain. Install its language plugin through the CLI.
+    "yaml": {},
 }
 
 # For the versioned SDKS we have a default version and additional versions with suffixes.

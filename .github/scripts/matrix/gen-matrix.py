@@ -56,7 +56,7 @@ for arch in archs:
 
     for sdk, info in versions.unversioned.items():
         # Default (and only) version for unversioned SDKs
-        matrix["include"].append(make_entry(sdk=sdk, arch=arch, language_version=info["version"], default=True))
+        matrix["include"].append(make_entry(sdk=sdk, arch=arch, language_version=info.get("version"), default=True))
 
     for sdk, info in versions.versioned.items():
         # Default version

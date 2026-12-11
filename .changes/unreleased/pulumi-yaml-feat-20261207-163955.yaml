@@ -1,0 +1,4 @@
+component: pulumi-yaml
+kind: feat
+body: Add Debian and UBI Pulumi YAML images.
+time: 2026-12-07T16:39:55.937474+01:00

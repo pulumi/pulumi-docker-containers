@@ -247,7 +247,7 @@ jobs:
       # Try to complete the scan for all images, even if one fails.
       fail-fast: false
       matrix:
-        sdk: ["nodejs", "python", "dotnet", "go"]
+        sdk: ["nodejs", "python", "dotnet", "go", "yaml"]
     steps:
       - name: Authenticate with Pulumi Cloud
         uses: pulumi/auth-actions@273044cc19e63ea565285da8edd4e059126a0bdb # v2.1.2
