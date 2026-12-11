@@ -67,7 +67,7 @@ jobs:
           SNYK_INTEGRATION_NAME: GITHUB_ACTIONS
           SNYK_INTEGRATION_VERSION: docker
         with:
-          args: snyk container test ${{ env.DOCKER_ORG }}/pulumi:${{ env.PULUMI_VERSION }}${{ matrix.suffix }}-${{ matrix.arch }} --severity-threshold=high --file=docker/pulumi/Dockerfile --sarif-file-output=snyk.sarif
+          args: snyk container test ${{ env.DOCKER_ORG }}/pulumi:${{ env.PULUMI_VERSION }}${{ matrix.suffix }}-${{ matrix.arch }} --severity-threshold=high --file=docker/pulumi/Dockerfile --platform=linux/${{ matrix.arch }} --sarif-file-output=snyk.sarif
       - name: Merge SARIF runs
         run: python ./.github/scripts/merge-sarif.py
       - name: Upload result to GitHub Code Scanning
@@ -114,7 +114,7 @@ jobs:
           SNYK_INTEGRATION_NAME: GITHUB_ACTIONS
           SNYK_INTEGRATION_VERSION: docker
         with:
-          args: snyk container test ${{ env.DOCKER_ORG }}/pulumi-provider-build-environment:${{ env.PULUMI_VERSION }}-${{ matrix.arch }} --severity-threshold=high --file=docker/pulumi/Dockerfile --sarif-file-output=snyk.sarif
+          args: snyk container test ${{ env.DOCKER_ORG }}/pulumi-provider-build-environment:${{ env.PULUMI_VERSION }}-${{ matrix.arch }} --severity-threshold=high --file=docker/pulumi/Dockerfile --platform=linux/${{ matrix.arch }} --sarif-file-output=snyk.sarif
       - name: Merge SARIF runs
         run: python ./.github/scripts/merge-sarif.py
       - name: Upload result to GitHub Code Scanning
