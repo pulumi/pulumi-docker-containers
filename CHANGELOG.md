@@ -5,6 +5,16 @@ Container versions follow the Pulumi CLI version. Entries describe container-spe
 See [legacy history](.changes/legacy.md) for the changelog before automated releases,
 including the original Unreleased section whose release assignments were not recorded.
 
+## 3.280.0
+
+### Features
+
+- [pulumi-yaml] Add Debian and UBI Pulumi YAML images.
+
+Includes [Pulumi CLI 3.280.0](https://github.com/pulumi/pulumi/releases/tag/v3.280.0).
+
+Container source: `f6074c20c56c8761fc6c5ceab838b09510aaa792`.
+
 ## 3.279.0
 
 Includes [Pulumi CLI 3.279.0](https://github.com/pulumi/pulumi/releases/tag/v3.279.0).
