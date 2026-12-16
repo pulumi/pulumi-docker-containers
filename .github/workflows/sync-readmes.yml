@@ -1,8 +1,9 @@
 permissions: write-all # Equivalent to default permissions plus id-token: write
-# Updates the description of every Pulumi image repository on Docker Hub and
-# AWS ECR Public Gallery from the READMEs in this repository. Each registry
-# keeps a single description per repository, so this runs at the end of each
-# release to keep the description in sync with the `latest` image.
+# Updates the description of every Pulumi image repository on Docker Hub from
+# the READMEs in this repository. Docker Hub keeps a single description per
+# repository, so this runs at the end of each release to keep the description
+# in sync with the `latest` image. ECR Public Gallery descriptions aren't synced
+# until this repo manages those repositories (#940).
 name: Sync READMEs
 on:
   workflow_dispatch:
@@ -54,28 +55,3 @@ jobs:
           repository: ${{ env.DOCKER_ORG }}/${{ matrix.repo }}
           short-description: ${{ matrix.short_description }}
           readme-filepath: ${{ matrix.readme }}
-      - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@e3dd6a429d7300a6a4c196c26e071d42e0343502 # v4
-        with:
-          aws-access-key-id: ${{ steps.esc-secrets.outputs.AWS_ACCESS_KEY_ID }}
-          aws-region: us-east-2
-          aws-secret-access-key: ${{ steps.esc-secrets.outputs.AWS_SECRET_ACCESS_KEY }}
-          role-duration-seconds: 3600
-          role-external-id: upload-pulumi-release
-          role-session-name: pulumi@githubActions
-          role-to-assume: ${{ steps.esc-secrets.outputs.AWS_UPLOAD_ROLE_ARN }}
-      - name: Update ECR Public Gallery description
-        env:
-          REPO: ${{ matrix.repo }}
-          README: ${{ matrix.readme }}
-          SHORT_DESCRIPTION: ${{ matrix.short_description }}
-        run: |
-          jq -n \
-            --arg description "$SHORT_DESCRIPTION" \
-            --rawfile aboutText "$README" \
-            '{description: $description, aboutText: $aboutText}' > "$RUNNER_TEMP/catalog-data.json"
-          # ECR Public is only available in us-east-1.
-          aws ecr-public put-repository-catalog-data \
-            --region us-east-1 \
-            --repository-name "$REPO" \
-            --catalog-data "file://$RUNNER_TEMP/catalog-data.json"
