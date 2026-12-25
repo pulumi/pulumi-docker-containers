@@ -45,7 +45,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Create URL to the run output
         id: vars
         run: echo run-url=https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID >> "$GITHUB_OUTPUT"
@@ -84,7 +84,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Set version to latest
         if: ${{ !env.PULUMI_VERSION }}
         run: |
@@ -190,7 +190,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Set version to latest
         if: ${{ !env.PULUMI_VERSION }}
         run: |
@@ -292,7 +292,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Set version to latest
         if: ${{ !env.PULUMI_VERSION }}
         run: |
@@ -322,7 +322,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - uses: actions/checkout@master
       - name: Define Matrix
         id: define-matrix
@@ -348,7 +348,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Set version to latest
         if: ${{ !env.PULUMI_VERSION }}
         run: |
@@ -450,7 +450,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - uses: actions/checkout@master
       - name: Define Matrix for UBI SDK Manifests
         id: define-matrix-sdk-manifests
@@ -476,7 +476,7 @@ jobs:
           requested-token-type: urn:pulumi:token-type:access_token:organization
       - name: Fetch secrets from ESC
         id: esc-secrets
-        uses: pulumi/esc-action@eec71a90d9989af7ff14bd700b83fc72fae36119 # v4
+        uses: pulumi/esc-action@4860d50a985a7a49af2e27b25ca42a4b8b85372f # v4
       - name: Set version to latest
         if: ${{ !env.PULUMI_VERSION }}
         run: |
