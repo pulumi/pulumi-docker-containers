@@ -82,7 +82,6 @@ jobs:
     uses: ./.github/workflows/ci-images.yml
     with:
       pulumi_version: ${{ github.event.inputs.pulumi_version || github.event.client_payload.ref || '' }}
-    secrets: inherit
 
   ci-ok:
     name: ci-ok
