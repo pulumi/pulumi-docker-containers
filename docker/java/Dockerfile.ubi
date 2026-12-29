@@ -20,7 +20,7 @@ WORKDIR /pulumi/projects
 # renovate: datasource=github-tags depName=apache/maven extractVersion=^maven-(?<version>.+)$
 ENV MAVEN_VERSION 3.9.14
 # renovate: datasource=gradle-version depName=gradle
-ENV GRADLE_VERSION 8.14.4
+ENV GRADLE_VERSION 8.14.9
 
 # Set from .github/scripts/matrix/versions.py by the build workflows.
 ARG LANGUAGE_VERSION
