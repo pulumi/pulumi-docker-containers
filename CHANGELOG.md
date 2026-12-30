@@ -5,6 +5,12 @@ Container versions follow the Pulumi CLI version. Entries describe container-spe
 See [legacy history](.changes/legacy.md) for the changelog before automated releases,
 including the original Unreleased section whose release assignments were not recorded.
 
+## 3.284.0
+
+Includes [Pulumi CLI 3.284.0](https://github.com/pulumi/pulumi/releases/tag/v3.284.0).
+
+Container source: `fdb4403b7754d617f15a817452dc650f879edafa`.
+
 ## 3.283.0
 
 Includes [Pulumi CLI 3.283.0](https://github.com/pulumi/pulumi/releases/tag/v3.283.0).
